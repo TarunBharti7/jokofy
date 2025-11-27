@@ -1,0 +1,415 @@
+[
+  {
+    "type": "child",
+    "joke": "Teacher: Why are you late? Child: Because the sign said ‘School Ahead—Go Slow!’"
+  },
+  {
+    "type": "child",
+    "joke": "Child: Mom, can I have a cookie? Mom: Dinner first. Child: But life is short, I’m starting with dessert!"
+  },
+  {
+    "type": "child",
+    "joke": "Kid: Dad, I’m hungry. Dad: Hi hungry, I’m dad. Kid: I regret speaking."
+  },
+  {
+    "type": "child",
+    "joke": "Child: I don’t want to go to school. Mom: Why? Child: Because there are too many people who know me there!"
+  },
+  {
+    "type": "child",
+    "joke": "Dad: Why did you eat your homework? Kid: Because my teacher said it was a piece of cake."
+  },
+  {
+    "type": "child",
+    "joke": "Child: Mom, can we get a cat? Mom: No. Child: Too late, it’s already inside."
+  },
+  {
+    "type": "child",
+    "joke": "Teacher: Why are you talking during class? Student: Why are you teaching during my conversation?"
+  },
+  {
+    "type": "child",
+    "joke": "Kid: My pencil broke! Teacher: Sharpen it. Kid: It’s emotionally broken."
+  },
+  {
+    "type": "child",
+    "joke": "Dad: What’s 2 + 2? Kid: Four. Dad: Correct. Kid: I know, I used a calculator."
+  },
+  {
+    "type": "child",
+    "joke": "Child: I’m not sleepy. *falls asleep instantly*"
+  },
+
+  {
+    "type": "friend",
+    "joke": "Friend 1: I failed math again. Friend 2: How? It’s the same paper! Friend 1: They changed the answers."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend: Why are you talking to your shoes? Me: They have tongues."
+  },
+  {
+    "type": "friend",
+    "joke": "Me: I'm hungry. Friend: Hi hungry, I'm friend."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend: Let’s workout. Me: Let's not."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend: I’m cold. Me: Go stand in the corner, it’s 90 degrees."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend: I saw you yesterday! Me: Why didn’t you say hi? Friend: I was avoiding you."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend: You changed! Me: I took a bath."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend: What’s the WiFi password? Me: Say please. Friend: Please. Me: No, that’s not it."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend: Did you study? Me: I opened the book. Friend: And? Me: I closed the book."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend: Why were you running? Me: To avoid responsibilities."
+  },
+
+  {
+    "type": "school",
+    "joke": "Teacher: What is H2O? Student: Water. Teacher: What is H2O4? Student: Drinking."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Why don't you do homework? Student: Because my pencil is tired."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Why are you sleeping? Student: Because your voice is too relaxing."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Define 'energy'. Student: The thing I don’t have."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Where is your homework? Student: I ate it. Teacher: Why? Student: You said it was a piece of cake."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Name a shape. Student: Circle. Teacher: Good. Student: I’m well-rounded."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: What comes after 4? Student: 5. Teacher: Excellent. Student: I used calculator."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Tell me a joke. Student: Your tests."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Why are you laughing? Student: My brain told me a joke."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: What is the past tense of go? Student: Gone. Teacher: No. Student: Then I gone."
+  },
+
+  {
+    "type": "tech",
+    "joke": "Programmer: I have a problem. Friend: Restart. Programmer: Now I have two problems."
+  },
+  {
+    "type": "tech",
+    "joke": "Why do developers hate nature? Too many bugs."
+  },
+  {
+    "type": "tech",
+    "joke": "I told my computer I needed a break, and now it won't stop sending me vacation ads."
+  },
+  {
+    "type": "tech",
+    "joke": "Programmer: I broke the server. Boss: How? Programmer: With skill."
+  },
+  {
+    "type": "tech",
+    "joke": "Why do programmers prefer dark mode? Because light attracts bugs."
+  },
+  {
+    "type": "tech",
+    "joke": "404: Joke not found."
+  },
+  {
+    "type": "tech",
+    "joke": "My code doesn’t work. I have no idea why. My code works. I have no idea why."
+  },
+  {
+    "type": "tech",
+    "joke": "AI: I can replace humans. Human: Then fix my printer. AI: No."
+  },
+  {
+    "type": "tech",
+    "joke": "Programmer: I need coffee. Code: I need fixing. Programmer: We all need something."
+  },
+  {
+    "type": "tech",
+    "joke": "Why did the computer get cold? It forgot to close its Windows."
+  },
+
+  {
+    "type": "adult",
+    "joke": "My wallet is like an onion… opening it makes me cry."
+  },
+  {
+    "type": "adult",
+    "joke": "I told my wife she should embrace her mistakes… she hugged me."
+  },
+  {
+    "type": "adult",
+    "joke": "I don't need anger management. I need people to stop irritating me."
+  },
+  {
+    "type": "adult",
+    "joke": "My bed and I are perfect for each other, but my alarm clock keeps trying to break us up."
+  },
+  {
+    "type": "adult",
+    "joke": "I ran out of coffee. This is the darkest moment of my life."
+  },
+  {
+    "type": "adult",
+    "joke": "I’m on a seafood diet. I see food, and I eat it."
+  },
+  {
+    "type": "adult",
+    "joke": "I hate when people say ‘age is just a number’. For me it’s a warning."
+  },
+  {
+    "type": "adult",
+    "joke": "Marriage is just texting each other ‘Do we need anything from the grocery store?’ forever."
+  },
+  {
+    "type": "adult",
+    "joke": "I’m not lazy. I’m energy efficient."
+  },
+  {
+    "type": "adult",
+    "joke": "Nothing makes you more aware of your age like bending down to pick something up."
+  },
+  {
+    "type": "child",
+    "joke": "Child: Dad, can you put my shoes on? Dad: I don't think they'll fit me."
+  },
+  {
+    "type": "child",
+    "joke": "Mom: Why is your room so messy? Child: Because I wanted it to look natural."
+  },
+  {
+    "type": "child",
+    "joke": "Child: Mom, I’m hungry. Mom: Hi hungry, I’m mom. Child: Mom… not now."
+  },
+  {
+    "type": "child",
+    "joke": "Kid: I don’t want to go to school. Dad: Why? Kid: Because no one likes me there! Dad: That doesn’t matter… You’re the principal!"
+  },
+  {
+    "type": "child",
+    "joke": "Child: Dad, what's the difference between a cat and a comma? Dad: I don’t know. Child: A cat has claws at the end of its paws, a comma is a pause at the end of a clause!"
+  },
+
+  {
+    "type": "friend",
+    "joke": "Friend: I’m on a seafood diet. Me: How does that work? Friend: I see food and I eat it."
+  },
+  {
+    "type": "friend",
+    "joke": "Me: I crashed my car into a tree. Friend: How? Me: I told it, ‘Stay in your lane!’ but it didn’t listen."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend 1: I’ll call you later. Friend 2: Please don’t call me ‘later’, call me by my name."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend: Bro, you need to stop saying 'bro'. Me: Sorry, bro."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend: Why did you bring a ladder to the party? Me: Because the drinks were on the house!"
+  },
+
+  {
+    "type": "school",
+    "joke": "Teacher: Why are you smiling at the test paper? Student: Because the questions are the same ones I didn't know last time!"
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Who invented algebra? Student: The person who wanted people to suffer."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: What comes after 7? Student: 8. Teacher: Good! Now what comes after 8? Student: 9. Teacher: Good! Now what comes after 10? Student: Jack, queen, king!"
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Name one important thing we get from the sun. Student: Vitamin D. Another student: Daylight!"
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Why didn't you finish your homework? Student: Because I already get enough stress from school, I didn’t want it at home."
+  },
+
+  {
+    "type": "tech",
+    "joke": "Why don't programmers like to go outside? Too many bugs."
+  },
+  {
+    "type": "tech",
+    "joke": "I told my computer I needed a break… now it won’t stop sending me KitKat ads."
+  },
+  {
+    "type": "tech",
+    "joke": "Why did the computer show up at work late? It had a hard drive."
+  },
+  {
+    "type": "tech",
+    "joke": "Programmer: I have a problem. Friend: What is it? Programmer: I don’t know, that’s the problem."
+  },
+  {
+    "type": "tech",
+    "joke": "I changed my password to ‘incorrect’. So when I forget it, the computer says, ‘Your password is incorrect.’"
+  },
+
+  {
+    "type": "adult",
+    "joke": "I need a six-month vacation… twice a year."
+  },
+  {
+    "type": "adult",
+    "joke": "I asked my wife what she wants for dinner. She said, 'Nothing'. I cooked nothing… now she’s angry."
+  },
+  {
+    "type": "adult",
+    "joke": "My bank account is like a phone battery… always on 1%."
+  },
+  {
+    "type": "adult",
+    "joke": "I’m not lazy. I’m on energy-saving mode."
+  },
+  {
+    "type": "adult",
+    "joke": "I told my boss three companies were after me… so I need a raise. Truth was, Amazon, Flipkart, and Zomato kept sending job alerts."
+  },
+
+  {
+    "type": "child",
+    "joke": "Child: Dad, can we get a dog? Dad: No. Child: What about a cat? Dad: No. Child: Fish? Dad: No. Child: Then why did you ask me to be honest?"
+  },
+  {
+    "type": "child",
+    "joke": "Kid: I don’t want to walk. Dad: Then fly!"
+  },
+  {
+    "type": "child",
+    "joke": "Mom: Why did you eat the whole cake? Kid: Because the box said ‘Best before today’."
+  },
+  {
+    "type": "child",
+    "joke": "Child: Dad, what's a solar eclipse? Dad: No sun, only darkness. Child: So, night? Dad: No, more dramatic."
+  },
+  {
+    "type": "child",
+    "joke": "Child: Mom, am I adopted? Mom: Not yet, but we are trying."
+  },
+
+  {
+    "type": "friend",
+    "joke": "Friend: I finally got 8 hours of sleep. Me: That’s great! Friend: It took three days, but still."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend 1: I ran 5 km today. Friend 2: Really? Friend 1: Yes… on PUBG map."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend: I need advice. Me: Then don't ask me."
+  },
+  {
+    "type": "friend",
+    "joke": "Friend: You’re late! Me: No, everyone else is just early."
+  },
+  {
+    "type": "friend",
+    "joke": "Me: I have no money. Friend: Same bro, let’s celebrate."
+  },
+
+  {
+    "type": "school",
+    "joke": "Teacher: What is a synonym for 'very important'? Student: Exam marks."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Why are you doing your homework on the floor? Student: You said it’s due on the ground level."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: What is the past tense of think? Student: Thunk."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Who broke the window? Student: I’m not saying anything until my lawyer comes."
+  },
+  {
+    "type": "school",
+    "joke": "Teacher: Why did you eat your homework? Student: You said it was a piece of cake!"
+  },
+
+  {
+    "type": "tech",
+    "joke": "My phone battery lasts longer than most relationships."
+  },
+  {
+    "type": "tech",
+    "joke": "How do computers get drunk? They take screenshots."
+  },
+  {
+    "type": "tech",
+    "joke": "I asked Siri why I'm still single… she turned off."
+  },
+  {
+    "type": "tech",
+    "joke": "WiFi: Connected. Internet: No. Me: Story of my life."
+  },
+  {
+    "type": "tech",
+    "joke": "Developer: My code works! Tester: But not correctly."
+  },
+
+  {
+    "type": "adult",
+    "joke": "I don’t need hair gel… I use stress daily."
+  },
+  {
+    "type": "adult",
+    "joke": "My diet plan: If I like it, I eat it."
+  },
+  {
+    "type": "adult",
+    "joke": "I cleaned my house… sorry, that was a typo. I meant *I thought about cleaning my house*."
+  },
+  {
+    "type": "adult",
+    "joke": "Someone called me lazy today. I almost responded."
+  },
+  {
+    "type": "adult",
+    "joke": "My doctor asked me to stop eating fast food… now I only order slow food."
+  }
+]
